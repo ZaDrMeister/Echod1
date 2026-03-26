@@ -1,4 +1,4 @@
-# 💙 EchoCare Connect
+# EchoCare Connect
 
 **A friendly AI companion for older adults living with type 2 diabetes**
 
@@ -23,7 +23,7 @@ EchoCare Connect is a WhatsApp-based wellbeing assistant that helps you stay con
 - Send a friendly reminder (never pushy!)
 - Just want to make sure you're doing okay
 
-### Family Updates
+### Family Engagment
 - Share updates with family members (only if you want!)
 - Let loved ones know how you're doing
 - Keep everyone connected
@@ -39,7 +39,7 @@ EchoCare Connect is a WhatsApp-based wellbeing assistant that helps you stay con
 
 **For medical questions or emergencies, always contact your doctor or call 911.**
 
-## 📱 How to Use EchoCare
+## How to Use EchoCare
 
 ### Getting Started
 
@@ -117,7 +117,7 @@ If you want family members to get occasional updates:
 
 ## 🎯 Tips for Best Experience
 
-### Do's ✅
+### Do's 
 - Check in daily (even just "Hi!")
 - Share your glucose readings when you measure
 - Talk naturally - EchoCare understands conversation
@@ -125,7 +125,7 @@ If you want family members to get occasional updates:
 - Ask questions about how EchoCare works
 - Tell EchoCare what time you prefer check-ins
 
-### Don'ts ❌
+### Don'ts 
 - Don't ask for medical advice (EchoCare will always say to ask your doctor)
 - Don't use it for emergencies (call 911 instead)
 - Don't expect diagnosis or treatment recommendations
@@ -220,7 +220,7 @@ A: This version is designed specifically for people with type 2 diabetes, but we
 > "EchoCare never judges me, even on days when my numbers aren't great. That means a lot."
 > — Linda, 65
 
-## 🚀 Coming Soon
+##  Coming Soon
 
 We're working on:
 - Medication reminders
@@ -230,7 +230,7 @@ We're working on:
 - Integration with glucose monitors
 - Video check-ins
 
-## 💙 Our Promise to You
+##  Our Promise to You
 
 EchoCare Connect is built with:
 - **Safety first** - We'll never give medical advice
